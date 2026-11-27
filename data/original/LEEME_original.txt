@@ -1,0 +1,18 @@
+FC10 — Base de datos inicial
+
+Contenido:
+- data/FC10_base_datos.xlsx
+- data/FC10_base_datos.csv
+- assets/logo_fc10.png
+
+La base conserva la estructura y los datos del archivo Excel proporcionado:
+- 27 filas (años 2000–2026)
+- 4 columnas: Ganadores de Balón de Oro, Ganadores de Champions League,
+  Ganadores de Bota de Oro y Ganadores de Liga MX.
+
+No se añadieron ni corrigieron ganadores. Los registros se conservaron tal como
+aparecen en el archivo original. Antes de publicar FC10, conviene verificar
+los datos históricos y completar los registros que falten si se desea ampliar
+la cobertura más allá de 2000–2026.
+
+El CSV está guardado en UTF-8 con BOM para facilitar su apertura en Excel.
